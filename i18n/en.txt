@@ -615,3 +615,8 @@ Node.js тесты => Node.js tests
 "Быстро. Раньше срока. Недорого. За разумную цену. Без суеты и лишних вопросов. Была интересная задача по автоматизации процесса выборки. Закрыл все три этапа с опережением графика. Все возникающие вопросы подкручивал оперативно и творчески. Не пришлось ничего разжевывать. Все общение с полуслова. Не пожалел. Рекомендую." => "Fast. Ahead of schedule. Inexpensive, a fair price. No fuss and no unnecessary questions. An interesting task automating the selection process. Closed all three stages ahead of schedule. Tweaked every question that came up quickly and creatively. Nothing had to be spelled out. We understood each other at half a word. No regrets. Recommended."
 Кейс 17 => Case 17
 · автозахват выплат => · payout auto-grab
+
+Создание сайта для News-бота => Website for the News bot
+"Благодарю исполнителя за выполненную работу. Все сделано максимально компетентно и качественно. Обязательно обращусь еще!" => "Thank you for the work. Everything was done with great competence and quality. I will definitely come back!"
+Отзыв на Kwork => Review on Kwork
+18 положительных отзывов · 0 отрицательных => 18 positive reviews · 0 negative · translated from Russian
